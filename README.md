@@ -1,14 +1,16 @@
 # Projecto-Final-Programacao-web
 API REST – Sistema de Controle de Estoque
 
-Está é a parte do back-end de um sistema de gestão de estoque, desenvolvido com Django REST Framework no backend e Vue 3 no frontend, permitindo controlar produtos, categorias, movimentações.
+Este projecto é a parte Back-end de um sistema de gestão de estoque, desenvolvido com Django REST Framework no backend e Vue 3 no frontend, permitindo controlar produtos, categorias, movimentações.
 
 **Tecnologias Utilizadas**
-Frontend
-Vue 3 – framework frontend 
-Vite – bundler rápido para desenvolvimento
-Pinia – gestor de estado (auth, sessão)
-TailwindCSS – estilização e responsividade
+**Backend**
+Python – linguagem principal do servidor
+Django – framework web
+Django REST Framework (DRF) – criação da API REST
+SQLite – banco de dados (configurável)
+JWT Authentication – autenticação por tokens
+
 
 **Funcionalidades do Sistema**
 + Gestão de Categorias
@@ -54,9 +56,15 @@ Produtos
 + DELETE	/api/movimentacoes/{id}/ : Excluir movimentação
 
 Configuração e Execução
-**Frontend**
-+ npm install
-+ npm run dev
+**Backend**
+**Primeiramtne, deve-se excluir a pasta env dentro de back-end**
++ python -m venv venv
++ venv\Scripts\activate
++ pip install -r requirements.txt
++ python manage.py migrate
++ python manage.py createsuperuser
++ python manage.py runserver
+
 
 
 Acesse no navegador:
